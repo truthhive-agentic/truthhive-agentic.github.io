@@ -147,6 +147,11 @@ class SiteBuild {
     if (!origin && links.publicOrigin) {
       throw new Error("links.json still names a public origin. Rebuild without --origin or pass the same --origin.");
     }
+    const bridge = await SiteBuild.readJson("bridge/agent-manifest.json");
+    const network = await SiteBuild.readJson(`${NETWORK}.network.json`);
+    if (manifest.peer_policy?.mode !== "open" || bridge.peer_policy?.mode !== "open" || network.peer_policy?.mode !== "open") {
+      throw new Error("Published peer_policy.mode must be open for read-only peer sharing.");
+    }
   }
 
   static async publishDist() {

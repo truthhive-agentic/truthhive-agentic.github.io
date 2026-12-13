@@ -8,6 +8,8 @@
 # triple-quoted strings, objects and arrays. No include directives and no substitutions.
 # Share text through commondefs.replacement_strings and {placeholder} instead.
 # A replacement string must not contain another {placeholder}: the browser expands once.
+# Read-only peer sharing is declared in agent-manifest.json. The published network and
+# bridge/agent-manifest.json copy that peer_policy.
 {
     "metadata": {
         "description": "TODO: one sentence on what visitors can do with this assistant.",

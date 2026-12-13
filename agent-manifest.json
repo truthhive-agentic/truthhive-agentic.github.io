@@ -27,9 +27,9 @@
   },
   "allowed_peers": [],
   "peer_policy": {
-    "mode": "closed",
+    "mode": "open",
     "deny_origins": [],
-    "note": "This network calls no partner sites. Read-only archive actions are shared through the bridge. Writes are not shared."
+    "note": "Read-only archive actions are shared with external peers. This site has no write actions, so an open peer policy does not expose a write."
   },
   "agent_mcp": {
     "protocol": "nsdeploy-agent-mcp/v1",

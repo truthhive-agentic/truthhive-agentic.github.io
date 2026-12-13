@@ -4,6 +4,12 @@
       "name": "truthhive_read"
     }
   ],
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "open",
+    "deny_origins": [],
+    "note": "Read-only archive actions are shared with external peers. This site has no write actions, so an open peer policy does not expose a write."
+  },
   "actions": {
     "version": 1,
     "module": "./bridge-actions.js"

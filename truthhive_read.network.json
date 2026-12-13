@@ -70,5 +70,11 @@
       "name": "website_list_missing_evidence",
       "toolbox": "website_list_missing_evidence"
     }
-  ]
+  ],
+  "peer_policy": {
+    "mode": "open",
+    "deny_origins": [],
+    "note": "Read-only archive actions are shared with external peers. This site has no write actions, so an open peer policy does not expose a write."
+  },
+  "allowed_peers": []
 }

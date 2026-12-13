@@ -206,7 +206,10 @@ test("every ledger row matches the published schema", async () => {
 
 test("read-only bridge shares claim checks and the manifest calls no partner", async () => {
   const loaded = await ArchiveSiteTest.load();
-  assert.equal(loaded.manifest.peer_policy.mode, "closed");
+  const bridge = JSON.parse(await readFile(new URL("../bridge/agent-manifest.json", import.meta.url), "utf8"));
+  assert.equal(loaded.manifest.peer_policy.mode, "open");
+  assert.equal(bridge.peer_policy.mode, "open");
+  assert.equal(loaded.config.peer_policy.mode, "open");
   assert.deepEqual(loaded.manifest.allowed_peers, []);
   const registered = [];
   await registerBridgeActions({

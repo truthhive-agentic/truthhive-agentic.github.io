@@ -3,6 +3,8 @@
 # Build from the official skill, or from a clone of cognizant-ai-labs/agentic-web:
 #   node scripts/build_site.mjs
 # This file stays in source/. The published site serves truthhive_read.network.json.
+# Read-only peer sharing is declared in agent-manifest.json. The build copies
+# peer_policy.mode "open" into the published network and bridge/agent-manifest.json.
 {
     "metadata": {
         "description": "Search published TruthHive investigations, check claims against quotes, and list unconfirmed evidence.",

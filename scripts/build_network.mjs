@@ -211,10 +211,14 @@ class NetworkBuilder {
     }
     this.added = this.runtimeContextSizes(runtime, network, frontMan);
     this.cruse = Boolean(network.config.cruse);
+    if (manifest?.peer_policy) {
+      config.peer_policy = manifest.peer_policy;
+      config.allowed_peers = Array.isArray(manifest.allowed_peers) ? manifest.allowed_peers : [];
+    }
     this.outputs.set(this.options.out, `${JSON.stringify(config, null, 2)}\n`);
     if (manifest !== null) {
       this.addDiscoveryFiles(manifest);
-      await this.addBridgeFiles();
+      await this.addBridgeFiles(manifest);
     }
     if (this.options.check) {
       await this.compareOutputs();
@@ -921,7 +925,7 @@ class NetworkBuilder {
    * manifest lists no action module, so the bridge shares no actions and loads none of
    * the site's code.
    */
-  async addBridgeFiles() {
+  async addBridgeFiles(manifest) {
     if (!this.writesBridge) {
       return;
     }
@@ -942,6 +946,8 @@ class NetworkBuilder {
           name: this.options.networkName,
         },
       ],
+      allowed_peers: Array.isArray(manifest?.allowed_peers) ? manifest.allowed_peers : [],
+      peer_policy: manifest?.peer_policy || { mode: "open", deny_origins: [] },
       actions: actions,
     };
     this.outputs.set(path.join(folder, "action-bridge.html"), page);
