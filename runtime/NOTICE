@@ -1,0 +1,18 @@
+TruthHive public archive runtime
+Copyright 2026
+
+This folder redistributes the browser runtime from:
+
+  cognizant-ai-labs/agentic-web
+  https://github.com/cognizant-ai-labs/agentic-web
+
+The upstream repository is licensed under the Apache License, Version 2.0.
+See LICENSE and LICENSE.txt in this folder.
+
+The upstream repository does not ship a NOTICE file. This NOTICE records the
+attribution for redistribution of that runtime.
+
+The runtime is the skill copy used by agentified websites. Site pages load it
+with relative paths. Loopback host names in the copied runtime are assembled
+at runtime so the published files do not store those host literals. The
+loopback checks themselves are unchanged.

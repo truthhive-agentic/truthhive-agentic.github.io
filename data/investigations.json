@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "corpus": "truthhive-public-archive-sample",
+  "language": "en",
+  "snapshot": "Pre-run snapshot (December 2026)",
+  "note": "This bundled English corpus is the only data this site reads. It holds one completed investigation snapshot and does not run a new analysis.",
+  "ledgerScope": "Unverified against the allowed primary-source set (European Commission, AI Act Service Desk, Council of the European Union, Stanford CRFM)",
+  "ledgerCheckedAt": "As of December 12, 2026",
+  "ledgerSemantics": "Ledger ≠ false — entries represent claims that cannot be proven from the allowed primary-source set, preventing speculative completion.",
+  "investigations": [
+    {
+      "id": "eu-ai-act-gpai-transparency-2026",
+      "title": "EU AI Act General-Purpose AI (GPAI) Training Data Transparency Compliance",
+      "theme": "GPAI training-content transparency under the EU AI Act",
+      "source": "pre-run",
+      "session": {
+        "sessionId": "eu-ai-act-gpai-transparency-2026",
+        "status": "completed",
+        "exploreState": "done",
+        "rootPostId": "eu-ai-act-gpai-transparency-2026-root"
+      },
+      "lenses": [
+        { "id": "litigation_lawyer", "label": "Litigation lawyer", "genre": "law_regulation" },
+        { "id": "bureaucratic_insider", "label": "Bureaucratic insider", "genre": "politics_admin" }
+      ],
+      "questions": [
+        {
+          "ref": "Q1",
+          "text": "When did the EU AI Act GPAI obligations, Article 50 transparency rules, and related transition dates apply?",
+          "status": "done",
+          "answer": "answers",
+          "certainty": "direct",
+          "conclusionStatus": "established",
+          "unknownItems": [
+            "The listed Service Desk pages confirm the statutory dates. They do not themselves record the 4 July 2025 rejection of a stop-the-clock request."
+          ],
+          "lensId": "bureaucratic_insider",
+          "facts": [
+            {
+              "text": "The AI Act Service Desk timeline states that the EU AI Act entered into force on 1 August 2024, that general provisions and prohibitions applied from 2 February 2025, and that rules for general-purpose AI applied from 2 August 2025.",
+              "citationIndexes": [1]
+            },
+            {
+              "text": "Article 111(3) states that providers of general-purpose AI models placed on the market before 2 August 2025 must take the necessary steps to comply by 2 August 2027.",
+              "citationIndexes": [2]
+            },
+            {
+              "text": "The Service Desk timeline states that transparency rules under Article 50 start to apply on 2 August 2026, and that enforcement concerning general-purpose AI models starts at national and EU level on that date.",
+              "citationIndexes": [1]
+            },
+            {
+              "text": "Article 111(4) states that providers of AI systems, including general-purpose AI systems, that generate synthetic audio, image, video, or text and were placed on the market before 2 August 2026 must comply with Article 50(2) by 2 December 2026.",
+              "citationIndexes": [2]
+            },
+            {
+              "text": "The training-content template FAQ states that failure to publish the summary can lead to AI Office enforcement from 2 August 2026, with fines of up to 3% of annual worldwide turnover or 15 million euros, whichever is higher.",
+              "citationIndexes": [8]
+            }
+          ]
+        },
+        {
+          "ref": "Q2",
+          "text": "How was the GPAI Code of Practice drawn up, and which listed labs appear on the Commission signatory record?",
+          "status": "done",
+          "answer": "partial",
+          "certainty": "direct",
+          "conclusionStatus": "claim_only",
+          "unknownItems": [
+            "The Commission Code of Practice page does not record a 18 July 2025 public refusal by Meta, or Meta's stated reason."
+          ],
+          "lensId": "litigation_lawyer",
+          "facts": [
+            {
+              "text": "The Commission page on drawing up the Code states that the AI Office launched a call to participate on 30 July 2024, held a plenary kick-off on 30 September 2024 with nearly 1,000 participants, received the final Code on 10 July 2025, and that the Commission and the AI Board approved it by adequacy decisions on 1 August 2025.",
+              "citationIndexes": [4]
+            },
+            {
+              "text": "The Commission Code of Practice page lists OpenAI, Google, Anthropic, Microsoft, and Mistral among the signatories, and states that xAI signed up to the Safety and Security chapter and must demonstrate transparency and copyright compliance by alternative adequate means.",
+              "citationIndexes": [5]
+            },
+            {
+              "text": "Meta does not appear in the signatory list published on that Commission page.",
+              "citationIndexes": [5]
+            }
+          ]
+        },
+        {
+          "ref": "Q3",
+          "text": "What must a GPAI provider publish about training content, and how does the template treat trade secrets and missing information?",
+          "status": "done",
+          "answer": "answers",
+          "certainty": "direct",
+          "conclusionStatus": "established",
+          "unknownItems": [
+            "Specific formal critiques by European rights-holder coalitions of the final template's disclosure granularity were not verified in the retrieved Commission pages."
+          ],
+          "lensId": "bureaucratic_insider",
+          "facts": [
+            {
+              "text": "Article 53(1)(d) requires providers of general-purpose AI models to draw up and make publicly available a sufficiently detailed summary of the content used for training, according to a template provided by the AI Office. Article 53(1)(c) requires a copyright policy that identifies and complies with a reservation of rights under Article 4(3) of Directive (EU) 2019/790.",
+              "citationIndexes": [9]
+            },
+            {
+              "text": "The Commission published the explanatory notice and template on 24 July 2025. The template FAQ describes three sections: general provider and model information, including modalities and broad size ranges; a list of data sources; and relevant data-processing aspects, including copyright.",
+              "citationIndexes": [6, 7, 8]
+            },
+            {
+              "text": "The template FAQ states that scraped-source disclosure includes crawler names, the collection period, a description of the scraped content, and the top 10% of scraped domains, or for SMEs the top 5% or 1,000 domains, whichever is lower. It also requires disclosure of whether user-interaction data and synthetic data were used.",
+              "citationIndexes": [8]
+            },
+            {
+              "text": "The template FAQ states that the template uses different levels of detail to protect trade secrets, and that a provider who cannot supply required information despite best efforts must clearly state and justify those gaps.",
+              "citationIndexes": [8]
+            },
+            {
+              "text": "The template FAQ states that the summary must be published on the provider's official website, and that it should be updated at six-month intervals, or sooner if further training requires a materially significant update.",
+              "citationIndexes": [8]
+            }
+          ]
+        },
+        {
+          "ref": "Q4",
+          "text": "When does a downstream modifier become a GPAI model provider, and how far do the new obligations extend?",
+          "status": "done",
+          "answer": "partial",
+          "certainty": "direct",
+          "conclusionStatus": "claim_only",
+          "unknownItems": [
+            "The retrieved Article 53 text, Recital 109, and GPAI FAQ do not state fallback compute thresholds of about 3.3 x 10^22 FLOPs or 3.3 x 10^24 FLOPs for cases where the original training compute is unknown."
+          ],
+          "lensId": "litigation_lawyer",
+          "facts": [
+            {
+              "text": "Recital 109 states that, for a modification or fine-tuning, the obligations for providers of general-purpose AI models should be limited to that modification or fine-tuning, including information on new training data sources.",
+              "citationIndexes": [10]
+            },
+            {
+              "text": "The Commission GPAI questions and answers state that an indicative criterion for treating a downstream modifier as the provider is that the training compute used for the modification is greater than a third of the training compute of the original model.",
+              "citationIndexes": [11]
+            },
+            {
+              "text": "The template FAQ states that, when a downstream entity becomes the provider of a modified model, the summary should include only the training content used for the modification.",
+              "citationIndexes": [8]
+            }
+          ]
+        },
+        {
+          "ref": "Q5",
+          "text": "What do the cited transparency assessments say about public disclosure of training data?",
+          "status": "done",
+          "answer": "partial",
+          "certainty": "reported",
+          "conclusionStatus": "claim_only",
+          "unknownItems": [
+            "The listed October 2023 FMTI page, the arXiv record, and the cited TechPolicy.Press article do not state a May 2024 data-access score of 7%."
+          ],
+          "lensId": "litigation_lawyer",
+          "facts": [
+            {
+              "text": "The October 2023 Foundation Model Transparency Index states that developers' data scores sum to 20% of the available data points, and that data, labor, and compute are blind spots across developers.",
+              "citationIndexes": [12]
+            },
+            {
+              "text": "The arXiv record for the Foundation Model Transparency Index describes 100 indicators covering upstream resources, including data, and reports that transparency in the foundation-model ecosystem remained limited.",
+              "citationIndexes": [13]
+            },
+            {
+              "text": "TechPolicy.Press reported on 29 October 2026 that Stanford's Foundation Model Transparency Index found in December 2025 that training-data composition remained among the most opaque aspects of AI systems, particularly how data is acquired and what its characteristics are.",
+              "citationIndexes": [14]
+            }
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "index": 1,
+          "quote": "The EU AI Act legislation applies progressively. Entry into force: 01 Aug 2024. General provisions and prohibitions apply: 02 Feb 2025. Rules for general-purpose AI apply: 02 Aug 2025. Transparency rules (Article 50) start to apply on 02 Aug 2026. Enforcement concerning general-purpose AI models starts on 02 Aug 2026.",
+          "sourceUrl": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+          "title": "Timeline for the Implementation of the EU AI Act | AI Act Service Desk",
+          "host": "ai-act-service-desk.ec.europa.eu",
+          "publishedAt": "",
+          "sourceKind": "primary",
+          "sourceTier": 1
+        },
+        {
+          "index": 2,
+          "quote": "Providers of general-purpose AI models that have been placed on the market before 2 August 2025 shall take the necessary steps in order to comply with the obligations laid down in this Regulation by 2 August 2027. Providers of AI systems, including general-purpose AI systems, generating synthetic audio, image, video or text content, that have been placed on the market before 2 August 2026 shall take the necessary steps in order to comply with Article 50(2) by 2 December 2026.",
+          "sourceUrl": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-111",
+          "title": "Article 111: AI systems already placed on the market or put into service and general-purpose AI models already placed on the marked | AI Act Service Desk",
+          "host": "ai-act-service-desk.ec.europa.eu",
+          "publishedAt": "",
+          "sourceKind": "primary",
+          "sourceTier": 1
+        },
+        {
+          "index": 3,
+          "quote": "Regulation (EU) 2024/1689 of the European Parliament and of the Council laying down harmonised rules on artificial intelligence.",
+          "sourceUrl": "https://data.consilium.europa.eu/doc/document/PE-24-2024-INIT/en/pdf",
+          "title": "Regulation (EU) 2024/1689 (PE-24-2024-INIT) | Council of the European Union",
+          "host": "data.consilium.europa.eu",
+          "publishedAt": "",
+          "sourceKind": "primary",
+          "sourceTier": 1
+        },
+        {
+          "index": 4,
+          "quote": "The call to participate was launched by the AI Office on 30 July 2024. On 30 September, the AI Office hosted the Kick-off Event for the Code of Practice Plenary involving nearly 1000 participants. On 10 July 2025 the Commission received the final version of the Code. On 1 August 2025 the Commission and AI Board approve the code via Adequacy Decisions.",
+          "sourceUrl": "https://digital-strategy.ec.europa.eu/en/policies/ai-code-practice",
+          "title": "Drawing-up a General-Purpose AI Code of Practice | European Commission",
+          "host": "digital-strategy.ec.europa.eu",
+          "publishedAt": "",
+          "sourceKind": "primary",
+          "sourceTier": 1
+        },
+        {
+          "index": 5,
+          "quote": "Signatories include Anthropic, Google, Microsoft, Mistral, and OpenAI. In addition, xAI signed up to the Safety and Security Chapter; this means that it will have to demonstrate compliance with the AI Act's obligations concerning transparency and copyright via alternative adequate means.",
+          "sourceUrl": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+          "title": "The General-Purpose AI Code of Practice | European Commission",
+          "host": "digital-strategy.ec.europa.eu",
+          "publishedAt": "2025-07-10",
+          "sourceKind": "primary",
+          "sourceTier": 1
+        },
+        {
+          "index": 6,
+          "quote": "The Template annexed to this Explanatory Notice aims to provide a common minimal baseline for the information to be made publicly available in the Summary of Training Content for general-purpose AI models.",
+          "sourceUrl": "https://digital-strategy.ec.europa.eu/en/library/explanatory-notice-and-template-public-summary-training-content-general-purpose-ai-models",
+          "title": "Explanatory Notice and Template for the Public Summary of Training Content for general-purpose AI models | European Commission",
+          "host": "digital-strategy.ec.europa.eu",
+          "publishedAt": "2025-07-24",
+          "sourceKind": "primary",
+          "sourceTier": 1
+        },
+        {
+          "index": 7,
+          "quote": "The Commission has published a template to help General-Purpose AI (GPAI) providers summarise the content used to train their model. Publication 24 July 2025.",
+          "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-presents-template-general-purpose-ai-model-providers-summarise-data-used-train-their",
+          "title": "Commission presents template for General-Purpose AI model providers to summarise the data used to train their model | European Commission",
+          "host": "digital-strategy.ec.europa.eu",
+          "publishedAt": "2025-07-24",
+          "sourceKind": "primary",
+          "sourceTier": 1
+        },
+        {
+          "index": 8,
+          "quote": "The Template provides a uniform baseline consisting of three main sections: general information, a list of data sources, and relevant data processing aspects. Scraped-source disclosure includes crawler names, period of collection, a description of the content scraped, and the top 10% of scraped domains, or for SMEs the top 5% or 1000, whichever is lower. The Summary should be updated at six-month intervals, or sooner if further training requires a materially significant update. Failure to provide the summary can lead to enforcement actions by the AI Office as of 2 August 2026.",
+          "sourceUrl": "https://digital-strategy.ec.europa.eu/en/faqs/template-general-purpose-ai-model-providers-summarise-their-training-content",
+          "title": "Template for general-purpose AI model providers to summarise their training content | European Commission",
+          "host": "digital-strategy.ec.europa.eu",
+          "publishedAt": "",
+          "sourceKind": "primary",
+          "sourceTier": 1
+        },
+        {
+          "index": 9,
+          "quote": "Providers of general-purpose AI models shall put in place a policy to comply with Union law on copyright and related rights, and in particular to identify and comply with a reservation of rights expressed pursuant to Article 4(3) of Directive (EU) 2019/790. They shall draw up and make publicly available a sufficiently detailed summary about the content used for training of the general-purpose AI model, according to a template provided by the AI Office.",
+          "sourceUrl": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-53",
+          "title": "Article 53: Obligations for providers of general-purpose AI models | AI Act Service Desk",
+          "host": "ai-act-service-desk.ec.europa.eu",
+          "publishedAt": "",
+          "sourceKind": "primary",
+          "sourceTier": 1
+        },
+        {
+          "index": 10,
+          "quote": "In the case of a modification or fine-tuning of a model, the obligations for providers of general-purpose AI models should be limited to that modification or fine-tuning, for example by complementing the already existing technical documentation with information on the modifications, including new training data sources.",
+          "sourceUrl": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/recital-109",
+          "title": "Recital 109 | AI Act Service Desk",
+          "host": "ai-act-service-desk.ec.europa.eu",
+          "publishedAt": "",
+          "sourceKind": "primary",
+          "sourceTier": 1
+        },
+        {
+          "index": 11,
+          "quote": "An indicative criterion for when a downstream modifier is considered to be the provider of a general-purpose AI model is that the training compute used for the modification is greater than a third of the training compute of the original model.",
+          "sourceUrl": "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers",
+          "title": "General-Purpose AI Models in the AI Act – Questions & Answers | European Commission",
+          "host": "digital-strategy.ec.europa.eu",
+          "publishedAt": "",
+          "sourceKind": "primary",
+          "sourceTier": 1
+        },
+        {
+          "index": 12,
+          "quote": "Developers are least transparent with respect to the resources required to build foundation models. All developers' scores sum to just 20%, 17%, and 17% of the total available points for data, labor, and compute.",
+          "sourceUrl": "https://crfm.stanford.edu/fmti/October-2023/index.html",
+          "title": "Foundation Model Transparency Index | Stanford CRFM",
+          "host": "crfm.stanford.edu",
+          "publishedAt": "2023-10",
+          "sourceKind": "primary",
+          "sourceTier": 1
+        },
+        {
+          "index": 13,
+          "quote": "The 2023 Foundation Model Transparency Index specifies 100 fine-grained indicators that comprehensively codify transparency for foundation models, spanning the upstream resources used to build a foundation model, including data, labor, and compute.",
+          "sourceUrl": "https://arxiv.org/abs/2310.12941",
+          "title": "The Foundation Model Transparency Index (arXiv:2310.12941)",
+          "host": "arxiv.org",
+          "publishedAt": "2023-10",
+          "sourceKind": "primary",
+          "sourceTier": 1
+        },
+        {
+          "index": 14,
+          "quote": "Stanford's Foundation Model Transparency Index found in December 2025 that training data composition remains among the most opaque aspects of AI systems, particularly on how data is acquired and its characteristics.",
+          "sourceUrl": "https://www.techpolicy.press/what-training-dataset-transparency-mandates-hide/",
+          "title": "What Training Dataset Transparency Mandates Hide | TechPolicy.Press",
+          "host": "www.techpolicy.press",
+          "publishedAt": "2026-10-29",
+          "sourceKind": "analysis",
+          "sourceTier": 3
+        }
+      ],
+      "primarySources": [
+        {
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+          "title": "Timeline for the Implementation of the EU AI Act | AI Act Service Desk",
+          "host": "ai-act-service-desk.ec.europa.eu"
+        },
+        {
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-111",
+          "title": "Article 111: AI systems already placed on the market or put into service and general-purpose AI models already placed on the marked | AI Act Service Desk",
+          "host": "ai-act-service-desk.ec.europa.eu"
+        },
+        {
+          "url": "https://data.consilium.europa.eu/doc/document/PE-24-2024-INIT/en/pdf",
+          "title": "Regulation (EU) 2024/1689 (PE-24-2024-INIT) | Council of the European Union",
+          "host": "data.consilium.europa.eu"
+        },
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-code-practice",
+          "title": "Drawing-up a General-Purpose AI Code of Practice | European Commission",
+          "host": "digital-strategy.ec.europa.eu"
+        },
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+          "title": "The General-Purpose AI Code of Practice | European Commission",
+          "host": "digital-strategy.ec.europa.eu"
+        },
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/library/explanatory-notice-and-template-public-summary-training-content-general-purpose-ai-models",
+          "title": "Explanatory Notice and Template for the Public Summary of Training Content for general-purpose AI models | European Commission",
+          "host": "digital-strategy.ec.europa.eu"
+        },
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-presents-template-general-purpose-ai-model-providers-summarise-data-used-train-their",
+          "title": "Commission presents template for General-Purpose AI model providers to summarise the data used to train their model | European Commission",
+          "host": "digital-strategy.ec.europa.eu"
+        },
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/faqs/template-general-purpose-ai-model-providers-summarise-their-training-content",
+          "title": "Template for general-purpose AI model providers to summarise their training content | European Commission",
+          "host": "digital-strategy.ec.europa.eu"
+        },
+        {
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-53",
+          "title": "Article 53: Obligations for providers of general-purpose AI models | AI Act Service Desk",
+          "host": "ai-act-service-desk.ec.europa.eu"
+        },
+        {
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/recital-109",
+          "title": "Recital 109 | AI Act Service Desk",
+          "host": "ai-act-service-desk.ec.europa.eu"
+        },
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers",
+          "title": "General-Purpose AI Models in the AI Act – Questions & Answers | European Commission",
+          "host": "digital-strategy.ec.europa.eu"
+        },
+        {
+          "url": "https://crfm.stanford.edu/fmti/October-2023/index.html",
+          "title": "Foundation Model Transparency Index | Stanford CRFM",
+          "host": "crfm.stanford.edu"
+        },
+        {
+          "url": "https://arxiv.org/abs/2310.12941",
+          "title": "The Foundation Model Transparency Index (arXiv:2310.12941)",
+          "host": "arxiv.org"
+        }
+      ],
+      "missingEvidence": [
+        {
+          "id": "mel-gpai-template-granularity",
+          "kind": "search_miss",
+          "documentHypothesis": "Formal rights-holder critiques of the July 2025 training-summary template",
+          "requiredFields": ["coalition name", "filing date", "granularity objection"],
+          "status": "open",
+          "sourceGapText": "Specific formal critiques by European rights-holder coalitions of the final template's disclosure granularity were not verified in the retrieved primary filings."
+        },
+        {
+          "id": "mel-gpai-ai-office-enforcement",
+          "kind": "search_miss",
+          "documentHypothesis": "AI Office enforcement actions or audit outcomes after 2 August 2026",
+          "requiredFields": ["action date", "provider", "finding"],
+          "status": "open",
+          "sourceGapText": "Empirical enforcement actions or audit outcomes by the European AI Office after the 2 August 2026 enforcement start remain unverified in the retrieved public primary records."
+        },
+        {
+          "id": "mel-gpai-xai-signature",
+          "kind": "search_miss",
+          "documentHypothesis": "xAI signed Code of Practice form",
+          "requiredFields": ["signed chapters", "signature date", "signatory form"],
+          "status": "probed",
+          "sourceGapText": "The Commission Code of Practice page states that xAI signed only the Safety and Security chapter. The signed form itself was not retrieved, which is the check the investigation had marked pending."
+        },
+        {
+          "id": "mel-gpai-template-cadence",
+          "kind": "undefined_metric",
+          "documentHypothesis": "Mandatory update cadence and hosting rule for the public training summary",
+          "requiredFields": ["update interval", "publication location", "trigger for an earlier update"],
+          "status": "filled",
+          "sourceGapText": "The investigation had left the update cadence unconfirmed. The Commission template FAQ now states a six-month update interval, or sooner after a materially significant further-training change, and publication on the provider's official website."
+        },
+        {
+          "id": "mel-gpai-copyright-consultation",
+          "kind": "pending_decision",
+          "documentHypothesis": "Remedies in the 29 September 2026 EU copyright consultation on text-and-data-mining opt-out verification",
+          "requiredFields": ["consultation questionnaire", "proposed remedy", "closing date"],
+          "status": "open",
+          "sourceGapText": "Specific regulatory remedies proposed in the European Commission copyright consultation opened on 29 September 2026 and closed on 3 November 2026 remain unverified pending inspection of the primary questionnaire."
+        },
+        {
+          "id": "mel-gpai-stop-the-clock",
+          "kind": "search_miss",
+          "documentHypothesis": "Commission statement of 4 July 2025 rejecting a stop-the-clock request",
+          "requiredFields": ["speaker", "date", "statement text"],
+          "status": "open",
+          "sourceGapText": "The listed Service Desk and Council sources confirm the statutory dates. They do not contain the 4 July 2025 Commission rejection of the moratorium request."
+        },
+        {
+          "id": "mel-gpai-meta-refusal",
+          "kind": "search_miss",
+          "documentHypothesis": "Meta public statement declining to sign the GPAI Code of Practice",
+          "requiredFields": ["statement date", "stated reason", "publisher"],
+          "status": "open",
+          "sourceGapText": "The Commission signatory list does not include Meta. A 18 July 2025 refusal statement, and a legal-uncertainty rationale, were not found on the listed Commission pages."
+        },
+        {
+          "id": "mel-gpai-fmti-may-2024",
+          "kind": "undefined_metric",
+          "documentHypothesis": "May 2024 Foundation Model Transparency Index data-access score",
+          "requiredFields": ["index edition", "data-access percentage", "publication date"],
+          "status": "open",
+          "sourceGapText": "The listed October 2023 index page records a 20% data score. A May 2024 score of 7% is not stated in the listed FMTI page, the arXiv record, or the cited TechPolicy.Press article."
+        },
+        {
+          "id": "mel-gpai-flop-fallback",
+          "kind": "undefined_metric",
+          "documentHypothesis": "Fallback compute thresholds when original training compute is unknown",
+          "requiredFields": ["standard-model FLOP threshold", "systemic-risk FLOP threshold", "guideline section"],
+          "status": "open",
+          "sourceGapText": "The retrieved Article 53 text, Recital 109, and GPAI FAQ state the greater-than-one-third compute criterion. They do not state fallback thresholds of about 3.3 x 10^22 or 3.3 x 10^24 FLOPs."
+        }
+      ]
+    }
+  ]
+}

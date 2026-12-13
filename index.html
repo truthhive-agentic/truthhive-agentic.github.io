@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Read-only TruthHive investigation archive. Browse a pre-run snapshot, citation sources, and the missing-evidence ledger without an API key.">
+    <title>TruthHive public archive</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./script.js"></script>
+    <script type="module" src="./site.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#archive">TruthHive <span>public archive</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#archive">Archive</a>
+        <a href="#sources">Sources</a>
+        <a href="#ledger">Ledger</a>
+        <a href="#assistant">Ask</a>
+      </nav>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="welcome">
+        <p class="eyebrow">Open Agentic Web · read-only wrapper</p>
+        <p class="snapshot-label">Pre-run snapshot (December 2026)</p>
+        <h1 id="welcome">Browse the published record.</h1>
+        <p>This page shows a bundled English investigation snapshot: themes, citation quotes, and the missing-evidence ledger. You can read every investigation, source, and ledger row without an API key. The chat assistant is optional and uses a key you choose.</p>
+        <p id="archive-status" class="demo-note">Loading the bundled archive…</p>
+      </section>
+      <section id="archive" aria-labelledby="archive-heading">
+        <h2 id="archive-heading">Investigations</h2>
+        <form id="search-form">
+          <label for="search-query">Search by theme or phrase</label>
+          <input id="search-query" name="query" maxlength="200" placeholder="GPAI, training content, copyright">
+          <button type="submit">Search</button>
+          <button type="button" id="show-all">Show all</button>
+        </form>
+        <div id="investigation-list" class="card-list"></div>
+        <div id="investigation-detail" class="detail"></div>
+        <noscript>Enable JavaScript to browse the archive. The snapshot data is in data/investigations.json.</noscript>
+      </section>
+      <section id="sources" aria-labelledby="sources-heading">
+        <h2 id="sources-heading">Citation sources</h2>
+        <p>Quotes below belong to the selected investigation. They are part of the December 2026 snapshot.</p>
+        <ul id="source-list" class="source-list"></ul>
+      </section>
+      <section id="ledger" aria-labelledby="ledger-heading">
+        <h2 id="ledger-heading">Missing Evidence Ledger</h2>
+        <p>Every ledger row in the snapshot is listed here. The selected investigation is marked.</p>
+        <p id="ledger-scope">Unverified against the allowed primary-source set (European Commission, AI Act Service Desk, Council of the European Union, Stanford CRFM)</p>
+        <p id="ledger-checked">As of December 12, 2026</p>
+        <p id="ledger-semantics">Ledger ≠ false — entries represent claims that cannot be proven from the allowed primary-source set, preventing speculative completion.</p>
+        <ul id="ledger-list" class="ledger-list"></ul>
+      </section>
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask the archive</h2>
+        <p>The archive above is already complete without a key. Chat is optional. Search a theme, check a claim against published quotes, or list what the snapshot still cannot confirm.</p>
+        <p class="assistant-note">If you use chat, your messages and the archive data the assistant reads go to the LLM provider you choose below. This site does not pay for model calls.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still browse the archive, sources, and ledger.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-panels">
+            <div data-ns-slot="chat"></div>
+            <div data-ns-slot="agents"></div>
+          </div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>TruthHive public archive · Pre-run snapshot (December 2026) · read-only</p>
+      <p>Code Apache-2.0 · Data CC BY 4.0 · <a href="https://github.com/truthhive-agentic/truthhive-agentic.github.io">Source</a></p>
+    </footer>
+  </body>
+</html>

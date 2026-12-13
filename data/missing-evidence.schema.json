@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "missing-evidence.schema.json",
+  "title": "Missing Evidence Ledger row",
+  "description": "One Missing Evidence Ledger record. A row is not a finding that the claim is false. It records a claim this snapshot could not prove from the allowed primary-source set.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "kind",
+    "documentHypothesis",
+    "requiredFields",
+    "status",
+    "sourceGapText"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^mel-[a-z0-9-]+$",
+      "description": "Stable ledger id, for example mel-gpai-fmti-may-2024."
+    },
+    "kind": {
+      "type": "string",
+      "enum": ["non_disclosure", "undefined_metric", "pending_decision", "search_miss"],
+      "description": "Why the allowed primary-source set did not prove the claim."
+    },
+    "documentHypothesis": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The document or figure the investigation looked for."
+    },
+    "requiredFields": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Fields that would be needed before the row could leave the ledger."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["open", "probed", "filled"],
+      "description": "Whether the gap is still open, was probed, or was later filled from an allowed source."
+    },
+    "sourceGapText": {
+      "type": "string",
+      "minLength": 1,
+      "description": "What the allowed primary sources do not establish."
+    }
+  }
+}

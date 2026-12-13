@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "truthhive_read",
+      "front_man": "truthhive_reader",
+      "aliases": [
+        "truthhive_read",
+        "truthhive_reader"
+      ],
+      "url": "truthhive_read"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

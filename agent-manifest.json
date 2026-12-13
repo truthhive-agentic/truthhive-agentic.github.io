@@ -1,0 +1,82 @@
+{
+  "brand": "TruthHive Public Archive Assistant",
+  "networks": [
+    {
+      "name": "truthhive_read",
+      "front_man": "truthhive_reader",
+      "hocon": "./truthhive_read.network.json",
+      "description": "Search published investigations, check claims against quotes, and list unconfirmed evidence.",
+      "tags": [
+        "agentified-website",
+        "read-only",
+        "investigation-archive"
+      ],
+      "sample_queries": [
+        "Search investigations about GPAI training-data transparency.",
+        "What primary sources support the Article 53 training-summary duty?",
+        "List the unconfirmed evidence for the EU AI Act GPAI investigation.",
+        "Does the archive establish a May 2024 transparency score of 7 percent?",
+        "Start a new Deep Dive on this topic and publish the result."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "This network calls no partner sites. Read-only archive actions are shared through the bridge. Writes are not shared."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "truthhive_read",
+    "front_man": "truthhive_reader",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0f5c4c"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "truthhive_read",
+        "front_man": "truthhive_reader",
+        "aliases": [
+          "truthhive_read",
+          "truthhive_reader"
+        ],
+        "url": "truthhive_read"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_archive_state",
+      "search_investigations",
+      "get_investigation",
+      "verify_claim",
+      "list_missing_evidence"
+    ]
+  }
+}
